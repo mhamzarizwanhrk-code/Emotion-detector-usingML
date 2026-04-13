@@ -1,1 +1,0 @@
-This code is about my project for machine learning that I did in 7th semester. It is a human emotion detector which detects and classifies emotions by the model being trained with already fed and live photos.
